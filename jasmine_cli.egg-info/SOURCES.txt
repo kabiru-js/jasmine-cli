@@ -1,0 +1,8 @@
+english_terminal.py
+pyproject.toml
+jasmine_cli.egg-info/PKG-INFO
+jasmine_cli.egg-info/SOURCES.txt
+jasmine_cli.egg-info/dependency_links.txt
+jasmine_cli.egg-info/entry_points.txt
+jasmine_cli.egg-info/requires.txt
+jasmine_cli.egg-info/top_level.txt

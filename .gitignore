@@ -1,0 +1,7 @@
+# Ignore configuration files with secrets
+config.json
+
+# Ignore Python virtual environment folders
+venv/
+__pycache__/
+*.pyc

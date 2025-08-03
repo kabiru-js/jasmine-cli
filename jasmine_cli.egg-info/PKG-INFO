@@ -1,0 +1,6 @@
+Metadata-Version: 2.4
+Name: jasmine-cli
+Version: 1.0.0
+Summary: A command-line tool to execute natural language instructions using an LLM.
+Requires-Dist: google-generativeai
+Requires-Dist: colorama
